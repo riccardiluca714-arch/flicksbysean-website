@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flicks by Sean - Professional Photography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="flicks-sean-css.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Flicks by Sean</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#book">Book</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Flicks by Sean</h1>
+            <p class="hero-subtitle">Capturing the moments that matter most to you</p>
+            <a href="#book" class="cta-button">Book Your Session</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-subtitle">A glimpse into my work</p>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery images will be populated by JavaScript for easy swapping -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Photography Services</h2>
+            <p class="section-subtitle">Professional photography for all your special moments</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="18" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                            <circle cx="12" cy="11" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Event Photography</h3>
+                    <p>Capture the essence and energy of your special events and gatherings with professional attention to detail</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Action Photography</h3>
+                    <p>Document fast-paced moments with precision and artistic flair, freezing time at the perfect instant</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Custom Sessions</h3>
+                    <p>Tailored photography sessions designed to meet your unique needs and creative vision</p>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <div class="about-content">
+                    <h3>About My Work</h3>
+                    <p>I provide professional photography services to capture your most important moments. Whether it's a special event, action-packed game, or custom session, I'll be there to document every detail with creativity and skill. All photos are delivered in high resolution for you to keep, share, and treasure forever.</p>
+                    <p>With years of experience and a passion for storytelling through imagery, I bring a unique perspective to every project. My goal is to create photographs that not only document moments but also evoke emotions and tell compelling stories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing & Packages</h2>
+            <p class="section-subtitle">Choose based on your needs - Team or Individual photos</p>
+            <p class="disclaimer-text" style="text-align: center; color: var(--text-gray); margin-bottom: 48px; font-size: 14px;"><strong>Disclaimer:</strong> Prices range depending on location</p>
+            
+            <div class="pricing-tabs">
+                <button class="pricing-tab active" data-type="individual">Individual Photos</button>
+                <button class="pricing-tab" data-type="team">Team Photos</button>
+            </div>
+            
+            <div class="pricing-content">
+                <!-- Individual Photos -->
+                <div class="pricing-type active" id="individual-pricing">
+                    <p class="pricing-description"></p>
+                    <div class="pricing-grid">
+                        <div class="pricing-card">
+                            <h3>20 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="individual-20-unedited" data-price="35" data-type="individual" data-photos="20" data-edited="false">
+                                    <span class="toggle-price">$35</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="individual-20-edited" data-price="50" data-type="individual" data-photos="20" data-edited="true">
+                                    <span class="toggle-price">$50</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>20 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="individual-20-unedited" data-price="35" data-type="individual" data-photos="20" data-edited="false">Select Package</button>
+                        </div>
+                        
+                        <div class="pricing-card featured">
+                            <div class="popular-badge">Most Popular</div>
+                            <h3>30 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="individual-30-unedited" data-price="40" data-type="individual" data-photos="30" data-edited="false">
+                                    <span class="toggle-price">$40</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="individual-30-edited" data-price="60" data-type="individual" data-photos="30" data-edited="true">
+                                    <span class="toggle-price">$60</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>30 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="individual-30-unedited" data-price="40" data-type="individual" data-photos="30" data-edited="false">Select Package</button>
+                        </div>
+                        
+                        <div class="pricing-card">
+                            <h3>50 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="individual-50-unedited" data-price="75" data-type="individual" data-photos="50" data-edited="false">
+                                    <span class="toggle-price">$75</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="individual-50-edited" data-price="89" data-type="individual" data-photos="50" data-edited="true">
+                                    <span class="toggle-price">$89</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>50 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="individual-50-unedited" data-price="75" data-type="individual" data-photos="50" data-edited="false">Select Package</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Photos -->
+                <div class="pricing-type" id="team-pricing">
+                    <p class="pricing-description"></p>
+                    <p class="pricing-note">Prices range depending on location</p>
+                    <div class="pricing-grid">
+                        <div class="pricing-card">
+                            <h3>40 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="team-40-unedited" data-price="70" data-type="team" data-photos="40" data-edited="false">
+                                    <span class="toggle-price">$70</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="team-40-edited" data-price="100" data-type="team" data-photos="40" data-edited="true">
+                                    <span class="toggle-price">$100</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>40 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="team-40-unedited" data-price="70" data-type="team" data-photos="40" data-edited="false">Select Package</button>
+                        </div>
+                        
+                        <div class="pricing-card featured">
+                            <div class="popular-badge">Most Popular</div>
+                            <h3>60 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="team-60-unedited" data-price="80" data-type="team" data-photos="60" data-edited="false">
+                                    <span class="toggle-price">$80</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="team-60-edited" data-price="120" data-type="team" data-photos="60" data-edited="true">
+                                    <span class="toggle-price">$120</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>60 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="team-60-unedited" data-price="80" data-type="team" data-photos="60" data-edited="false">Select Package</button>
+                        </div>
+                        
+                        <div class="pricing-card">
+                            <h3>100 Photos</h3>
+                            <div class="price-toggle-group">
+                                <button class="price-toggle-btn active" data-package="team-100-unedited" data-price="150" data-type="team" data-photos="100" data-edited="false">
+                                    <span class="toggle-price">$150</span>
+                                    <span class="toggle-label">Unedited</span>
+                                </button>
+                                <button class="price-toggle-btn" data-package="team-100-edited" data-price="179" data-type="team" data-photos="100" data-edited="true">
+                                    <span class="toggle-price">$179</span>
+                                    <span class="toggle-label">Edited</span>
+                                </button>
+                            </div>
+                            <ul class="features">
+                                <li>100 photos</li>
+                                <li>High resolution</li>
+                                <li>Digital download (Drive)</li>
+                            </ul>
+                            <button class="select-package-btn" data-package="team-100-unedited" data-price="150" data-type="team" data-photos="100" data-edited="false">Select Package</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book" class="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Session</h2>
+            <p class="section-subtitle">Complete your booking and secure your date</p>
+            
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="photo-type">Photo Type *</label>
+                        <select id="photo-type" name="photo-type" required>
+                            <option value="">Select photo type</option>
+                            <option value="individual">Individual Photos</option>
+                            <option value="team">Team Photos</option>
+                            <option value="custom">Custom Package</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="package">Package *</label>
+                        <select id="package" name="package" required>
+                            <option value="">Select a package</option>
+                            <option value="individual-20-unedited" data-type="individual" data-photos="20" data-edited="false">Individual - 20 Photos Unedited ($35)</option>
+                            <option value="individual-20-edited" data-type="individual" data-photos="20" data-edited="true">Individual - 20 Photos Edited ($50)</option>
+                            <option value="individual-30-unedited" data-type="individual" data-photos="30" data-edited="false">Individual - 30 Photos Unedited ($40)</option>
+                            <option value="individual-30-edited" data-type="individual" data-photos="30" data-edited="true">Individual - 30 Photos Edited ($60)</option>
+                            <option value="individual-50-unedited" data-type="individual" data-photos="50" data-edited="false">Individual - 50 Photos Unedited ($75)</option>
+                            <option value="individual-50-edited" data-type="individual" data-photos="50" data-edited="true">Individual - 50 Photos Edited ($89)</option>
+                            <option value="team-40-unedited" data-type="team" data-photos="40" data-edited="false">Team - 40 Photos Unedited ($70)</option>
+                            <option value="team-40-edited" data-type="team" data-photos="40" data-edited="true">Team - 40 Photos Edited ($100)</option>
+                            <option value="team-60-unedited" data-type="team" data-photos="60" data-edited="false">Team - 60 Photos Unedited ($80)</option>
+                            <option value="team-60-edited" data-type="team" data-photos="60" data-edited="true">Team - 60 Photos Edited ($120)</option>
+                            <option value="team-100-unedited" data-type="team" data-photos="100" data-edited="false">Team - 100 Photos Unedited ($150)</option>
+                            <option value="team-100-edited" data-type="team" data-photos="100" data-edited="true">Team - 100 Photos Edited ($179)</option>
+                            <option value="custom">Custom Package</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="edited-option">Photo Editing *</label>
+                    <select id="edited-option" name="edited-option" required>
+                        <option value="">Select editing option</option>
+                        <option value="unedited">Unedited</option>
+                        <option value="edited">Edited</option>
+                    </select>
+                    <small style="color: var(--text-gray); font-size: 12px; margin-top: 8px; display: block;">Please select whether you want edited or unedited photos</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                    <label for="sport">Service Type *</label>
+                    <select id="sport" name="sport" required>
+                        <option value="">Select a service type</option>
+                        <option value="event">Event Photography</option>
+                        <option value="action">Action Photography</option>
+                        <option value="custom">Custom Session</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Event Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="location">Location *</label>
+                    <input type="text" id="location" name="location" placeholder="Venue name and address" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="team">Subject/Group Name</label>
+                    <input type="text" id="team" name="team" placeholder="Name of person, team, or group">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Additional Details</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell me about your event, special requests, or any questions you have..."></textarea>
+                </div>
+                
+                <div class="payment-section" id="paymentSection" style="display: none;">
+                    <h3 class="payment-title">Payment Information</h3>
+                    <p class="payment-note">A deposit of 50% is required to secure your booking. The remaining balance is due on the day of the event.</p>
+                    
+                    <div class="form-group">
+                        <label for="payment-method">Payment Method *</label>
+                        <select id="payment-method" name="payment-method" required>
+                            <option value="">Select payment method</option>
+                            <option value="cash">Cash (Day of Event)</option>
+                            <option value="card">Credit/Debit Card</option>
+                            <option value="paypal">PayPal</option>
+                            <option value="venmo">Venmo</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-summary" id="formSummary" style="display: none;">
+                    <h4>Booking Summary</h4>
+                    <div class="summary-row">
+                        <span>Package:</span>
+                        <span id="summary-package">-</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Deposit (50%):</span>
+                        <span id="summary-deposit">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Remaining:</span>
+                        <span id="summary-remaining">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Amount Due Today:</span>
+                        <span id="summary-total">$0.00</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-button" id="submitBtn">Submit Booking Request</button>
+            </form>
+            
+            <div class="form-success" id="formSuccess" style="display: none;">
+                <h3>✓ Booking Request Sent!</h3>
+                <p>Thanks for your booking request. Sean will review your details and get back to you soon to confirm your booking and payment.</p>
+                <button id="newBookingBtn" class="submit-button" type="button">Make Another Booking</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Follow me on social media or reach out directly</p>
+            
+            <div class="social-links">
+                <a href="https://www.instagram.com/flicksbysean_/" class="social-link" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    <span>Instagram</span>
+                </a>
+                <a href="mailto:Flicksbysean1@gmail.com" class="social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/>
+                    </svg>
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Flicks by Sean. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="pricing-config.js"></script>
+    <script src="flicks-sean-js.js"></script>
+</body>
+</html>
